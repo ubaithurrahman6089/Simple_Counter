@@ -1,0 +1,42 @@
+#lab{
+    display:block;
+    text-align:center;
+    font-size: 10em;
+    font-family: Helvetica;
+    background-color: aqua;
+}
+
+#btncontainer
+{
+
+    text-align:center;
+}
+
+.buttons{
+    padding:10px 20px;
+    font-size: 1.5em;
+    color:white;
+    font-family: bold;
+    border-radius: 20px;
+    border:none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+
+
+
+ #inc{
+    background-color: green;
+
+ }
+
+ #dec{
+    background-color: red;
+ }
+
+ #rst
+{
+    background-color: black;
+}
+
